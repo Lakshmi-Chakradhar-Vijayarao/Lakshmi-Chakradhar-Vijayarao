@@ -47,7 +47,7 @@ I study when the evidence used to make claims about large language models can be
 - Every claim is tracked in a claims registry. When a held-out or controlled test fails, the claim is withdrawn and the record says so. Example: an early-answer-commitment result in reasoning models ("90% fewer thinking tokens") was withdrawn in November 2026 after an instrument check showed the probe tracked position in the reasoning chain.
 - Repositories from earlier phases carry a dated status note at the top pointing to the version that replaced them.
 
-## Earlier projects (2025)
+## Earlier projects (archived)
 
 These were the starting point for the papers above. Several of their headline claims were later revised by those papers; each repository's README opens with a status note.
 
