@@ -9,7 +9,7 @@ I study when the evidence used to make claims about large language models can be
 #### Current work: do tests of reasoning measure reasoning?
 
 - **Stated-answer following in Multimodal-CoT** (pre-registered; active). The answer stage follows a wrong stated answer 91% of the time against correct evidence. Removing stated answers from the training rationales cut this to 66.9% at no accuracy cost (replicated on new seeds, −29.6 pp). A known corrupted-answer method cut following by 83 pp on constructed conflicts but only about 5 pp on the model's own natural errors: constructed-conflict tests overstate robustness.
-- **Harmful overthinking under validated measurement** (in progress; two models complete). A published reasoning-model failure metric reports 22–33 points. With a validated verifier, a swap-trace chance baseline and truncated traces separated, the effect is 0.5 points on Qwen3-4B (90% CI 0.0–1.3) and 2.2 points on R1-Distill-1.5B (0.6–3.9).
+- **Harmful overthinking under validated measurement** (three models complete; write-up in progress). A published reasoning-model failure metric reports 22–33 points. With a validated verifier, a swap-trace chance baseline and truncated traces separated, the effect is 0.5 points on Qwen3-4B (90% CI 0.0–1.3) and 2.2 points on R1-Distill-1.5B (0.6–3.9). On the paper's own Qwen3-8B, with its settings, the released scorer gives 15.0% against a chance baseline of 10.0%, and probing every line raises the baseline more than the score (26.7% vs 16.7%).
 
 #### Papers
 
