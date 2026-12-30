@@ -2,7 +2,7 @@
 
 I study when the evidence used to make claims about large language models can be trusted: whether a detector score, a label, a faithfulness test or an intervention result reflects the **model** or the **instrument** that measured it. I build the checks that tell the two apart, and turn them on my own results, on published ones, and on the open-source tools the field uses to score models.
 
-[Email](mailto:lakshmichakradhar.v@gmail.com) · [LinkedIn](https://linkedin.com/in/lakshmichakradharvijayarao) · M.S. Computer Science, UT Dallas (2025)
+[Email](mailto:lakshmichakradhar.v@gmail.com) · [LinkedIn](https://linkedin.com/in/lakshmichakradharvijayarao) · [ORCID](https://orcid.org/0009-0002-9858-5571) · M.S. Computer Science, UT Dallas (2025)
 
 ---
 
